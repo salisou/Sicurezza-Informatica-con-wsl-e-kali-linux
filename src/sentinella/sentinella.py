@@ -9,6 +9,7 @@ from .macos_inspector import MacOSInspector
 from .platform_inspector import PlatformInspector
 from .renderer import TerminalRenderer
 from .windows_inspector import WindowsInspector
+from .wsl_inspector import WSLInspector
 
 
 CheckName = Literal[
@@ -42,6 +43,8 @@ class Sentinella:
             "Darwin": MacOSInspector,
         }
         inspector_type = inspectors.get(self.system, PlatformInspector)
+        if self.system == "Linux" and WSLInspector.is_wsl():
+            inspector_type = WSLInspector
         self.inspector = inspector_type(command_runner)
 
     def run_check(self, check: CheckName) -> Finding:

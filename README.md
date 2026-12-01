@@ -36,6 +36,14 @@ Per ottenere il rapporto in JSON:
 py -m src.sentinella --json
 ```
 
+### Kali Linux su WSL2
+
+Sentinella riconosce automaticamente l'ambiente WSL e applica avvisi specifici:
+alcuni controlli descrivono soltanto la distribuzione Linux virtualizzata e non
+possono certificare lo stato di sicurezza dell'host Windows. Consulta la guida
+[Installazione e verifiche su Kali Linux WSL2](docs/KALI-WSL2.md) prima di
+interpretare i risultati relativi a firewall, Wi-Fi, cifratura del disco e
+Secure Boot.
 ### Linux e macOS
 
 Dalla cartella principale del progetto, rendi eseguibile lo script (solo la
