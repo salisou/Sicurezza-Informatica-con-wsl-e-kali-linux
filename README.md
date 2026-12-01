@@ -36,6 +36,10 @@ Per ottenere il rapporto in JSON:
 py -m src.sentinella --json
 ```
 
+### Comandi di diagnostica Linux e Windows
+
+Per confrontare firewall, antivirus, porte, Wi-Fi, DNS, SSH, cifratura e Secure Boot
+tra Kali e Windows, consulta la [guida ai comandi di diagnostica](docs/DIAGNOSTICA-LINUX-WINDOWS.md).
 ### Kali Linux su WSL2
 
 Sentinella riconosce automaticamente l'ambiente WSL e applica avvisi specifici:
